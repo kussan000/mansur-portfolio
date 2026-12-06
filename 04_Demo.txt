@@ -1,0 +1,28 @@
+TSIS #01 - Personal Portfolio Website
+Student: Mansur Kussan (KBTU, Software Engineering)
+
+PUBLIC URL (HTTPS, InfinityFree):
+https://24b031859.ct.ws/
+
+GITHUB REPOSITORY (public):
+https://github.com/kussan000/mansur-portfolio
+
+FINAL COMMIT IDENTIFIER:
+f4afcfa54b7d7384a9c820a813d335ec8e32c4f2
+(NOTE FOR STUDENT: check that this is the top commit in the repo. If you edited README afterwards, replace with the new code.)
+
+AI TOOL FOR VIBE-CODING: ChatGPT. Code review/debugging/refactoring: Claude.
+
+HOW TO DEMO (about 3 minutes):
+1. Open the URL; check https:// and the padlock.
+2. Switch language EN -> RU -> KZ with the language button; the tab title also changes.
+3. Switch light/dark theme with the theme button.
+4. Scroll through: About, Education, Skills, Projects, Achievements, Interests, Contact.
+5. Click Email, Telegram, GitHub and "View repository" links.
+6. Open on a phone: check the burger menu and no horizontal scrolling.
+
+TECH: HTML, CSS, vanilla JavaScript (no frameworks, no backend). Translations in script.js; theme and language saved in localStorage.
+
+TESTING STATUS (manual, honest):
+- Confirmed by screenshots: home page, Skills, Russian, Kazakh, theme toggle, mobile view.
+- NOT yet verified: link clicks, English as a separate test, feedback from another person.
